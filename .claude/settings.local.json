@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir -p ~/.claude/commands && cp ~/Documents/skills/spec-driven/.claude/commands/spec.md ~/.claude/commands/ && cp ~/Documents/skills/spec-driven/.claude/commands/git-flow.md ~/.claude/commands/)",
+      "Bash(mv ~/Documents/skills/spec-driven/.claude/commands/spec.md ~/Documents/skills/spec-driven/.claude/commands/create-spec.md && mv ~/Documents/skills/spec-driven/.claude/commands/git-flow.md ~/Documents/skills/spec-driven/.claude/commands/git-workflow.md && mv ~/.claude/commands/spec.md ~/.claude/commands/create-spec.md && mv ~/.claude/commands/git-flow.md ~/.claude/commands/git-workflow.md)"
+    ]
+  }
+}
