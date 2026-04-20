@@ -1,0 +1,38 @@
+export interface Post {
+  id: number
+  user_id: number
+  category_name: string
+  content: string
+  forgives_count: number
+  is_like: boolean
+  is_bookmarks: boolean
+  comment_count: number
+  name: string
+  image: string
+  created_at: string
+  updated_at: string
+}
+
+export interface PostInputs {
+  category_id: string
+  content: string
+}
+
+export interface CurrentPage {
+  last_page: number
+  total?: number
+}
+
+export interface ForgiveState {
+  [key: number]: { forgive: boolean; forgiveCount: number }
+}
+
+export interface BookMarkState {
+  [key: number]: { bookmark: boolean }
+}
+
+export interface PaginatedResponse<T> {
+  data: T[]
+  last_page: number
+  total: number
+}
